@@ -1,0 +1,22 @@
+.products-container{
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.proitem{
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    height: 300px;
+    border: 1px solid black;
+    background-color: transparent;
+}
+.imait{
+    width:200px;
+    height: 230px;
+}
+.item{
+    list-style-type: none;
+    margin: 5px;
+}

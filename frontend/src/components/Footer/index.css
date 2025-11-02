@@ -1,0 +1,68 @@
+.footer-section{
+    background-color: black;
+    padding: 10px;
+}
+.signup{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.contact-details{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.end-details{
+    display: flex;
+    flex-direction: row;
+    
+}
+.terms{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.marketing{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+h1{
+    color: white;
+}
+p{
+    color: white;
+}
+.pimg{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    background-color: white;
+}
+.upper{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.user-details{
+    display: flex;
+    flex-direction: row;
+}
+.muse{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.end-details{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.sub{
+    background-color: black;
+    border-radius: 8px;
+    color: white;
+    margin-left: 5px;
+}
